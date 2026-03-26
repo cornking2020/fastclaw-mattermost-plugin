@@ -1,0 +1,25 @@
+{
+  "id": "mattermost",
+  "name": "Mattermost Channel",
+  "version": "0.1.0",
+  "description": "Connects FastClaw agents to a Mattermost server via the WebSocket API",
+  "type": "channel",
+  "command": "./mattermost-plugin",
+  "capabilities": ["channel"],
+  "config": {
+    "serverUrl": {
+      "type": "string",
+      "required": true,
+      "default": "http://mattermost:8065"
+    },
+    "token": {
+      "type": "string",
+      "required": true,
+      "sensitive": true
+    },
+    "channelId": {
+      "type": "string",
+      "required": false
+    }
+  }
+}
